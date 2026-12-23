@@ -1,0 +1,1505 @@
+{
+  "companyName": "مجموعة الآفاق التعليمية",
+  "academicYear": "2026 - 2027",
+  "settings": {
+    "companyName": "مجموعة الآفاق التعليمية",
+    "academicYear": "2026 - 2027",
+    "currency": "ر.س",
+    "taxNumber": "310482910400003",
+    "supportPhone": "920014820",
+    "supportEmail": "admin@afaq-edu.example",
+    "headquarters": "الرياض - طريق الملك فهد"
+  },
+  "branches": [
+    {
+      "id": "br-1",
+      "name": "أكاديمية الآفاق الرئيسية - الرياض",
+      "city": "الرياض",
+      "director": "د. طارق المنصور",
+      "phone": "0504128890",
+      "capacity": 600,
+      "status": "active",
+      "schoolCode": "SCH-101",
+      "maxTeachers": 40,
+      "maxStaff": 20
+    },
+    {
+      "id": "br-2",
+      "name": "فرع الآفاق للغات والتقنية - جدة",
+      "city": "جدة",
+      "director": "أ. سارة العتيبي",
+      "phone": "0558321104",
+      "capacity": 420,
+      "status": "active",
+      "schoolCode": "SCH-102",
+      "maxTeachers": 40,
+      "maxStaff": 20
+    },
+    {
+      "id": "br-3",
+      "name": "مركز المستقبل التأسيسي - الدمام",
+      "city": "الدمام",
+      "director": "أ. فيصل الدوسري",
+      "phone": "0549017732",
+      "capacity": 300,
+      "status": "expansion",
+      "schoolCode": "SCH-103",
+      "maxTeachers": 40,
+      "maxStaff": 20
+    }
+  ],
+  "students": [
+    {
+      "id": "std-1",
+      "fullName": "يوسف فهد العلي",
+      "studentCode": "STD-2601",
+      "branchId": "br-1",
+      "grade": "الثاني الثانوي",
+      "guardianName": "فهد العلي",
+      "guardianPhone": "0509988771",
+      "status": "active",
+      "enrolledAt": "2026-09-01",
+      "nationalPlatformId": "NAT-2026-1001",
+      "birthDate": "2010-05-14",
+      "section": "شعبة أ",
+      "archived": false
+    },
+    {
+      "id": "std-2",
+      "fullName": "ليان عبد الرحمن الشمري",
+      "studentCode": "STD-2602",
+      "branchId": "br-1",
+      "grade": "الأول الثانوي",
+      "guardianName": "عبد الرحمن الشمري",
+      "guardianPhone": "0508877662",
+      "status": "active",
+      "enrolledAt": "2026-09-02",
+      "nationalPlatformId": "NAT-2026-1002",
+      "birthDate": "2010-05-14",
+      "section": "شعبة ب",
+      "archived": false
+    },
+    {
+      "id": "std-3",
+      "fullName": "عمر ماجد الغامدي",
+      "studentCode": "STD-2603",
+      "branchId": "br-2",
+      "grade": "الثالث المتوسط",
+      "guardianName": "ماجد الغامدي",
+      "guardianPhone": "0557766553",
+      "status": "active",
+      "enrolledAt": "2026-09-03",
+      "nationalPlatformId": "NAT-2026-1003",
+      "birthDate": "2010-05-14",
+      "section": "شعبة أ",
+      "archived": false
+    },
+    {
+      "id": "std-4",
+      "fullName": "جود سلطان المالكي",
+      "studentCode": "STD-2604",
+      "branchId": "br-2",
+      "grade": "الثاني الثانوي",
+      "guardianName": "سلطان المالكي",
+      "guardianPhone": "0546655444",
+      "status": "active",
+      "enrolledAt": "2026-09-04",
+      "nationalPlatformId": "NAT-2026-1004",
+      "birthDate": "2010-05-14",
+      "section": "شعبة ب",
+      "archived": false
+    },
+    {
+      "id": "std-5",
+      "fullName": "راشد ناصر السبيعي",
+      "studentCode": "STD-2605",
+      "branchId": "br-3",
+      "grade": "السادس الابتدائي",
+      "guardianName": "ناصر السبيعي",
+      "guardianPhone": "0565544335",
+      "status": "active",
+      "enrolledAt": "2026-09-05",
+      "nationalPlatformId": "NAT-2026-1005",
+      "birthDate": "2010-05-14",
+      "section": "شعبة أ",
+      "archived": false
+    },
+    {
+      "id": "std-6",
+      "fullName": "سلمى وليد الشهري",
+      "studentCode": "STD-2606",
+      "branchId": "br-1",
+      "grade": "الثالث الثانوي",
+      "guardianName": "وليد الشهري",
+      "guardianPhone": "0504433226",
+      "status": "suspended",
+      "enrolledAt": "2026-09-06",
+      "nationalPlatformId": "NAT-2026-1006",
+      "birthDate": "2010-05-14",
+      "section": "شعبة ب",
+      "archived": false
+    }
+  ],
+  "teachers": [
+    {
+      "id": "tch-1",
+      "fullName": "أ. خالد بن عبد الله السالم",
+      "employeeCode": "TCH-101",
+      "branchId": "br-1",
+      "department": "الرياضيات والعلوم",
+      "subject": "الرياضيات المتقدمة",
+      "phone": "0501122334",
+      "monthlySalary": 9500,
+      "status": "active",
+      "staffCategory": "permanent_teacher",
+      "payModel": "monthly_salary",
+      "rateAmount": 0,
+      "weeklyLessonsQuota": 18,
+      "completedLessons": 0,
+      "cancelledLessons": 0,
+      "makeupLessons": 0,
+      "lateCount": 0,
+      "payrollApproved": true,
+      "loggedSessionKeys": [],
+      "qualifications": "بكالوريوس تربوي معتمد",
+      "contractType": "عقد سنوي",
+      "archived": false
+    },
+    {
+      "id": "tch-2",
+      "fullName": "أ. نورة محمد القحطاني",
+      "employeeCode": "TCH-102",
+      "branchId": "br-1",
+      "department": "التقنية والبرمجة",
+      "subject": "أساسيات الحاسب والأنظمة الذكية",
+      "phone": "0552233445",
+      "monthlySalary": 10200,
+      "status": "active",
+      "completedLessons": 1,
+      "cancelledLessons": 0,
+      "makeupLessons": 0,
+      "lateCount": 0,
+      "payrollApproved": false,
+      "loggedSessionKeys": [
+        "VERIFY-TEST-KEY-01"
+      ],
+      "staffCategory": "permanent_teacher",
+      "payModel": "monthly_salary",
+      "rateAmount": 0,
+      "weeklyLessonsQuota": 18,
+      "qualifications": "بكالوريوس تربوي معتمد",
+      "contractType": "عقد سنوي",
+      "archived": false
+    },
+    {
+      "id": "tch-3",
+      "fullName": "أ. عمر حسن الزهراني",
+      "employeeCode": "TCH-201",
+      "branchId": "br-2",
+      "department": "اللغات",
+      "subject": "اللغة الإنجليزية الأكاديمية",
+      "phone": "0543344556",
+      "monthlySalary": 8800,
+      "status": "active",
+      "staffCategory": "permanent_teacher",
+      "payModel": "monthly_salary",
+      "rateAmount": 0,
+      "weeklyLessonsQuota": 18,
+      "completedLessons": 0,
+      "cancelledLessons": 0,
+      "makeupLessons": 0,
+      "lateCount": 0,
+      "payrollApproved": true,
+      "loggedSessionKeys": [],
+      "qualifications": "بكالوريوس تربوي معتمد",
+      "contractType": "عقد سنوي",
+      "archived": false
+    },
+    {
+      "id": "tch-4",
+      "fullName": "أ. ريم إبراهيم الحربي",
+      "employeeCode": "TCH-301",
+      "branchId": "br-3",
+      "department": "التأسيس والمهارات",
+      "subject": "اللغة العربية والخطابة",
+      "phone": "0564455667",
+      "monthlySalary": 8400,
+      "status": "leave",
+      "staffCategory": "permanent_teacher",
+      "payModel": "monthly_salary",
+      "rateAmount": 0,
+      "weeklyLessonsQuota": 18,
+      "completedLessons": 0,
+      "cancelledLessons": 0,
+      "makeupLessons": 0,
+      "lateCount": 0,
+      "payrollApproved": true,
+      "loggedSessionKeys": [],
+      "qualifications": "بكالوريوس تربوي معتمد",
+      "contractType": "عقد سنوي",
+      "archived": false
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-1",
+      "title": "مسار التفاضل والتكامل التطبيقي",
+      "code": "MATH-204",
+      "branchId": "br-1",
+      "teacherId": "tch-1",
+      "grade": "الثاني الثانوي",
+      "schedule": "الأحد - الثلاثاء - الخميس · 08:30 ص",
+      "room": "قاعة A-102",
+      "capacity": 30,
+      "enrolledCount": 24,
+      "studentIds": [
+        "std-1",
+        "std-2"
+      ]
+    },
+    {
+      "id": "crs-2",
+      "title": "مختبر البرمجة والأنظمة الذكية",
+      "code": "TECH-108",
+      "branchId": "br-1",
+      "teacherId": "tch-2",
+      "grade": "الأول الثانوي",
+      "schedule": "الإثنين - الأربعاء · 10:15 ص",
+      "room": "معمل الحاسب 2",
+      "capacity": 25,
+      "enrolledCount": 22,
+      "studentIds": [
+        "std-1",
+        "std-2"
+      ]
+    },
+    {
+      "id": "crs-3",
+      "title": "مهارات المحادثة والكتابة الأكاديمية",
+      "code": "ENG-301",
+      "branchId": "br-2",
+      "teacherId": "tch-3",
+      "grade": "الثالث المتوسط",
+      "schedule": "يومي · 09:30 ص",
+      "room": "قاعة B-201",
+      "capacity": 28,
+      "enrolledCount": 26,
+      "studentIds": [
+        "std-3",
+        "std-4"
+      ]
+    },
+    {
+      "id": "crs-4",
+      "title": "أساسيات القراءة والإلقاء التفاعلي",
+      "code": "ARB-105",
+      "branchId": "br-3",
+      "teacherId": "tch-4",
+      "grade": "السادس الابتدائي",
+      "schedule": "الأحد - الأربعاء · 11:00 ص",
+      "room": "قاعة C-104",
+      "capacity": 24,
+      "enrolledCount": 18,
+      "studentIds": [
+        "std-5"
+      ]
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-1",
+      "date": "2026-12-06",
+      "branchId": "br-1",
+      "studentId": "std-1",
+      "status": "present",
+      "note": ""
+    },
+    {
+      "id": "att-2",
+      "date": "2026-12-06",
+      "branchId": "br-1",
+      "studentId": "std-2",
+      "status": "present",
+      "note": ""
+    },
+    {
+      "id": "att-3",
+      "date": "2026-12-06",
+      "branchId": "br-2",
+      "studentId": "std-3",
+      "status": "late",
+      "note": "تأخر 10 دقائق"
+    },
+    {
+      "id": "att-4",
+      "date": "2026-12-06",
+      "branchId": "br-2",
+      "studentId": "std-4",
+      "status": "present",
+      "note": ""
+    },
+    {
+      "id": "att-5",
+      "date": "2026-12-06",
+      "branchId": "br-3",
+      "studentId": "std-5",
+      "status": "absent",
+      "note": "إجازة مرضية"
+    }
+  ],
+  "invoices": [
+    {
+      "id": "inv-1",
+      "invoiceNumber": "INV-2026-001",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "title": "رسوم الفصل الدراسي الأول",
+      "amount": 6500,
+      "dueDate": "2026-09-15",
+      "status": "paid",
+      "paidAt": "2026-09-10"
+    },
+    {
+      "id": "inv-2",
+      "invoiceNumber": "INV-2026-002",
+      "studentId": "std-2",
+      "branchId": "br-1",
+      "title": "رسوم الفصل الدراسي الأول + معمل التقنية",
+      "amount": 7200,
+      "dueDate": "2026-09-15",
+      "status": "paid",
+      "paidAt": "2026-09-12"
+    },
+    {
+      "id": "inv-3",
+      "invoiceNumber": "INV-2026-003",
+      "studentId": "std-3",
+      "branchId": "br-2",
+      "title": "رسوم برنامج اللغات المكثف",
+      "amount": 5400,
+      "dueDate": "2026-10-01",
+      "status": "paid",
+      "paidAt": "2026-12-06"
+    },
+    {
+      "id": "inv-4",
+      "invoiceNumber": "INV-2026-004",
+      "studentId": "std-4",
+      "branchId": "br-2",
+      "title": "رسوم الفصل الدراسي الأول",
+      "amount": 6500,
+      "dueDate": "2026-09-20",
+      "status": "overdue",
+      "paidAt": null
+    },
+    {
+      "id": "inv-5",
+      "invoiceNumber": "INV-2026-005",
+      "studentId": "std-5",
+      "branchId": "br-3",
+      "title": "رسوم المرحلة التأسيسية",
+      "amount": 4800,
+      "dueDate": "2026-10-10",
+      "status": "pending",
+      "paidAt": null
+    }
+  ],
+  "grades": [
+    {
+      "id": "grd-mxc9nwo3-ll4j",
+      "studentId": "std-1",
+      "courseId": "crs-2",
+      "branchId": "br-1",
+      "examTitle": "تقييم مفاهيم البرمجة والأنظمة الذكية",
+      "score": 0,
+      "maxScore": 20,
+      "examDate": "2026-12-06",
+      "remarks": "تصحيح تلقائي عبر نظام الامتحانات الإلكترونية"
+    },
+    {
+      "id": "grd-1",
+      "studentId": "std-1",
+      "courseId": "crs-1",
+      "branchId": "br-1",
+      "examTitle": "اختبار منتصف الفصل الأول",
+      "score": 94,
+      "maxScore": 100,
+      "examDate": "2026-10-20",
+      "remarks": "أداء متميز في مسائل التكامل"
+    },
+    {
+      "id": "grd-2",
+      "studentId": "std-1",
+      "courseId": "crs-2",
+      "branchId": "br-1",
+      "examTitle": "تقييم المشروع العملي",
+      "score": 91,
+      "maxScore": 100,
+      "examDate": "2026-10-25",
+      "remarks": "تطبيق عملي منظم"
+    },
+    {
+      "id": "grd-3",
+      "studentId": "std-2",
+      "courseId": "crs-2",
+      "branchId": "br-1",
+      "examTitle": "تقييم المشروع العملي",
+      "score": 96,
+      "maxScore": 100,
+      "examDate": "2026-10-25",
+      "remarks": "الأولى على المجموعة"
+    },
+    {
+      "id": "grd-4",
+      "studentId": "std-3",
+      "courseId": "crs-3",
+      "branchId": "br-2",
+      "examTitle": "اختبار المحادثة والكتابة",
+      "score": 84,
+      "maxScore": 100,
+      "examDate": "2026-10-22",
+      "remarks": "تحسن ملحوظ في الطلاقة"
+    },
+    {
+      "id": "grd-5",
+      "studentId": "std-4",
+      "courseId": "crs-3",
+      "branchId": "br-2",
+      "examTitle": "اختبار المحادثة والكتابة",
+      "score": 89,
+      "maxScore": 100,
+      "examDate": "2026-10-22",
+      "remarks": "مشاركة صفية نشطة"
+    },
+    {
+      "id": "grd-6",
+      "studentId": "std-5",
+      "courseId": "crs-4",
+      "branchId": "br-3",
+      "examTitle": "التقييم الشهري للقراءة",
+      "score": 78,
+      "maxScore": 100,
+      "examDate": "2026-10-28",
+      "remarks": "يحتاج متابعة في الإملاء"
+    }
+  ],
+  "onlineExams": [
+    {
+      "id": "exm-1",
+      "title": "الاختبار التشخيصي الأول — التفاضل والتكامل",
+      "courseId": "crs-1",
+      "branchId": "br-1",
+      "durationMinutes": 15,
+      "randomize": true,
+      "createdAt": "2026-12-06",
+      "questions": [
+        {
+          "id": "q-1",
+          "type": "mcq",
+          "prompt": "ما مشتقة الدالة f(x) = 3x² + 5؟",
+          "options": [
+            "6x",
+            "3x",
+            "6x + 5",
+            "x²"
+          ],
+          "correctIndex": 0,
+          "points": 10
+        },
+        {
+          "id": "q-2",
+          "type": "true_false",
+          "prompt": "مشتقة أي دالة ثابتة تساوي صفراً دائماً.",
+          "options": [
+            "صحيح",
+            "خطأ"
+          ],
+          "correctIndex": 0,
+          "points": 10
+        }
+      ]
+    },
+    {
+      "id": "exm-2",
+      "title": "تقييم مفاهيم البرمجة والأنظمة الذكية",
+      "courseId": "crs-2",
+      "branchId": "br-1",
+      "durationMinutes": 20,
+      "randomize": false,
+      "createdAt": "2026-12-06",
+      "questions": [
+        {
+          "id": "q-3",
+          "type": "mcq",
+          "prompt": "أي بنية بيانات تعمل وفق مبدأ الأول دخولاً الأول خروجاً (FIFO)؟",
+          "options": [
+            "المكدس (Stack)",
+            "الطابور (Queue)",
+            "الشجرة الثنائية",
+            "الجدول التجزئي"
+          ],
+          "correctIndex": 1,
+          "points": 10
+        },
+        {
+          "id": "q-4",
+          "type": "true_false",
+          "prompt": "تساعد الخوارزميات في تقليل التعقيد الزمني لمعالجة البيانات الكبيرة.",
+          "options": [
+            "صحيح",
+            "خطأ"
+          ],
+          "correctIndex": 0,
+          "points": 10
+        }
+      ]
+    }
+  ],
+  "examSessions": [
+    {
+      "id": "ses-1",
+      "examId": "exm-1",
+      "branchId": "br-1",
+      "studentId": "std-1",
+      "status": "answering",
+      "attemptNumber": 1,
+      "startedAt": "2026-12-06 20:39",
+      "lastActiveAt": "2026-12-06 20:39",
+      "proctorWarnings": 0,
+      "cameraActive": true,
+      "consentGiven": true,
+      "verificationNote": "تمت مطابقة البطاقة الرقمية للطالب",
+      "timelineEvents": [
+        {
+          "time": "20:39",
+          "event": "دخول القاعة بعد الموافقة على سياسة المراقبة"
+        },
+        {
+          "time": "20:39",
+          "event": "تفعيل التحقق بالكاميرا بنجاح"
+        }
+      ]
+    },
+    {
+      "id": "ses-2",
+      "examId": "exm-1",
+      "branchId": "br-1",
+      "studentId": "std-2",
+      "status": "not_entered",
+      "attemptNumber": 1,
+      "startedAt": "",
+      "lastActiveAt": "",
+      "proctorWarnings": 0,
+      "cameraActive": false,
+      "consentGiven": false,
+      "timelineEvents": []
+    }
+  ],
+  "examSubmissions": [],
+  "gateLogs": [
+    {
+      "id": "gate-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "direction": "in",
+      "timestamp": "2026-12-06 07:18",
+      "pickupPerson": "حافلة المدرسة R-01",
+      "authorized": true,
+      "note": "دخول عبر مسح بطاقة QR"
+    },
+    {
+      "id": "gate-2",
+      "studentId": "std-2",
+      "branchId": "br-1",
+      "direction": "in",
+      "timestamp": "2026-12-06 07:24",
+      "pickupPerson": "عبد الرحمن الشمري (الأب)",
+      "authorized": true,
+      "note": "حضور منتظم"
+    }
+  ],
+  "libraryBooks": [
+    {
+      "id": "lib-1",
+      "title": "مبادئ التفاضل والتكامل للمرحلة الثانوية",
+      "author": "د. ناصر السالم",
+      "subject": "الرياضيات",
+      "stage": "الثانوية",
+      "barcode": "BK-900124",
+      "branchId": "br-1",
+      "totalCopies": 12,
+      "availableCopies": 11,
+      "borrowedByStudentId": "std-1",
+      "dueDate": "2026-12-20"
+    },
+    {
+      "id": "lib-2",
+      "title": "مدخل إلى هياكل البيانات والخوارزميات",
+      "author": "م. طارق الحربي",
+      "subject": "الحاسب الآلي",
+      "stage": "الثانوية",
+      "barcode": "BK-900258",
+      "branchId": "br-1",
+      "totalCopies": 8,
+      "availableCopies": 8,
+      "borrowedByStudentId": null,
+      "dueDate": null
+    },
+    {
+      "id": "lib-3",
+      "title": "قواعد الكتابة الأكاديمية باللغة الإنجليزية",
+      "author": "د. ريم العتيبي",
+      "subject": "اللغة الإنجليزية",
+      "stage": "المتوسطة",
+      "barcode": "BK-900310",
+      "branchId": "br-2",
+      "totalCopies": 15,
+      "availableCopies": 14,
+      "borrowedByStudentId": "std-3",
+      "dueDate": "2026-12-18"
+    }
+  ],
+  "behaviorRecords": [
+    {
+      "id": "beh-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "type": "positive",
+      "points": 15,
+      "category": "التميز العلمي والمبادرة",
+      "description": "مشاركة فعالة في قيادة فريق مختبر البرمجة",
+      "recordedBy": "أ. نورة القحطاني",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "beh-2",
+      "studentId": "std-2",
+      "branchId": "br-1",
+      "type": "positive",
+      "points": 20,
+      "category": "الانضباط والمواظبة",
+      "description": "التزام كامل بالحضور المبكر طوال الشهر",
+      "recordedBy": "د. طارق المنصور",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "beh-3",
+      "studentId": "std-3",
+      "branchId": "br-2",
+      "type": "violation",
+      "points": -5,
+      "category": "تأخر صباحي متكرر",
+      "description": "تأخر عن الطابور الصباحي 10 دقائق",
+      "recordedBy": "أ. عمر الزهراني",
+      "date": "2026-12-06"
+    }
+  ],
+  "busRoutes": [
+    {
+      "id": "bus-1",
+      "busCode": "BUS-RYD-01",
+      "driverName": "سعد محمد القحطاني",
+      "driverPhone": "0507711223",
+      "routeName": "خط الشمال — حي الياسمين والنرجس",
+      "stops": "حي النرجس · حي الياسمين · طريق أنس بن مالك · البوابة الرئيسية",
+      "branchId": "br-1",
+      "departureTime": "06:30 ص",
+      "status": "on_time",
+      "studentIds": [
+        "std-1",
+        "std-2"
+      ]
+    },
+    {
+      "id": "bus-2",
+      "busCode": "BUS-JED-02",
+      "driverName": "فهد سالم الحربي",
+      "driverPhone": "0558822334",
+      "routeName": "خط الشاطئ — الروضة والسلامة",
+      "stops": "حي السلامة · شارع الأمير سلطان · حي الروضة · فرع جدة",
+      "branchId": "br-2",
+      "departureTime": "06:45 ص",
+      "status": "on_time",
+      "studentIds": [
+        "std-3",
+        "std-4"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-mxc9nwo3-w5dh",
+      "branchId": "br-1",
+      "senderName": "نظام الدرجات الآلي",
+      "senderRole": "teacher",
+      "recipientLabel": "ولي أمر: يوسف فهد العلي",
+      "channel": "alert",
+      "subject": "رصد درجة جديدة — تقييم مفاهيم البرمجة والأنظمة الذكية",
+      "body": "حصل الطالب يوسف فهد العلي على درجة 0 من 20 في تقييم مفاهيم البرمجة والأنظمة الذكية.",
+      "createdAt": "2026-12-06 20:00"
+    },
+    {
+      "id": "msg-1",
+      "branchId": "br-1",
+      "senderName": "أ. نورة القحطاني",
+      "senderRole": "teacher",
+      "recipientLabel": "ولي أمر: يوسف فهد العلي",
+      "channel": "chat",
+      "subject": "إشادة بمستوى الطالب في المختبر",
+      "body": "السلام عليكم، نود إشعاركم بتميز الطالب يوسف في مشروع الأنظمة الذكية هذا الأسبوع.",
+      "createdAt": "2026-12-06 20:00"
+    },
+    {
+      "id": "msg-2",
+      "branchId": "br-3",
+      "senderName": "نظام الحضور الآلي",
+      "senderRole": "branch_manager",
+      "recipientLabel": "ولي أمر: راشد ناصر السبيعي",
+      "channel": "alert",
+      "subject": "تنبيه غياب يومي",
+      "body": "تم تسجيل حالة غياب (إجازة مرضية) للطالب راشد ناصر السبيعي لهذا اليوم.",
+      "createdAt": "2026-12-06 20:00"
+    }
+  ],
+  "meetings": [
+    {
+      "id": "mtg-1",
+      "branchId": "br-1",
+      "title": "اجتماع متابعة الخطة الدراسية للفصل الأول",
+      "hostName": "د. طارق المنصور",
+      "participantName": "فهد العلي (ولي أمر)",
+      "date": "2026-12-06",
+      "time": "16:30",
+      "status": "scheduled",
+      "notes": "مراجعة تقدم الطالب في الرياضيات والمختبر"
+    },
+    {
+      "id": "mtg-2",
+      "branchId": "br-2",
+      "title": "لجنة تقييم برامج اللغات والتقنية",
+      "hostName": "أ. سارة العتيبي",
+      "participantName": "أ. عمر الزهراني",
+      "date": "2026-12-06",
+      "time": "13:00",
+      "status": "completed",
+      "notes": "تم اعتماد تحديث الحقيبة التدريبية"
+    }
+  ],
+  "expenses": [
+    {
+      "id": "exp-1",
+      "branchId": "br-1",
+      "title": "صيانة معامل الحاسب والشبكة الداخلية",
+      "category": "maintenance",
+      "amount": 4200,
+      "date": "2026-12-06",
+      "vendor": "شركة النظم الحديثة للصيانة"
+    },
+    {
+      "id": "exp-2",
+      "branchId": "br-2",
+      "title": "توريد مستلزمات مكتبية وكتب دراسية",
+      "category": "procurement",
+      "amount": 3150,
+      "date": "2026-12-06",
+      "vendor": "مكتبة المعرفة التربوية"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "aud-mxdie3bm-a77x",
+      "timestamp": "2026-12-07 16:52",
+      "actor": "المسؤول الإداري",
+      "action": "حذف مالك منصة",
+      "module": "إدارة المنصة",
+      "details": "مالك معدل"
+    },
+    {
+      "id": "aud-mxdie3bg-wfc3",
+      "timestamp": "2026-12-07 16:52",
+      "actor": "المسؤول الإداري",
+      "action": "تحديث بيانات مالك المنصة",
+      "module": "إدارة المنصة",
+      "details": "مالك معدل"
+    },
+    {
+      "id": "aud-mxdie3b8-1r3a",
+      "timestamp": "2026-12-07 16:52",
+      "actor": "مالك تجريبي",
+      "action": "تسجيل دخول مدير/مستخدم",
+      "module": "الأمان والصلاحيات",
+      "details": "مالك تجريبي"
+    },
+    {
+      "id": "aud-mxdie394-29q3",
+      "timestamp": "2026-12-07 16:52",
+      "actor": "المسؤول الإداري",
+      "action": "إضافة مالك منصة جديد",
+      "module": "إدارة المنصة",
+      "details": "مالك تجريبي (@test.owner.tmp)"
+    },
+    {
+      "id": "aud-mxdfzsd8-2q7c",
+      "timestamp": "2026-12-07 15:45",
+      "actor": "المسؤول الإداري",
+      "action": "حذف حساب مستخدم/مدير",
+      "module": "الأمان والصلاحيات",
+      "details": "اختبار مدير مؤقت"
+    },
+    {
+      "id": "aud-mxdfzsbe-zi9b",
+      "timestamp": "2026-12-07 15:45",
+      "actor": "اختبار مدير مؤقت",
+      "action": "تسجيل دخول مدير/مستخدم",
+      "module": "الأمان والصلاحيات",
+      "details": "اختبار مدير مؤقت"
+    },
+    {
+      "id": "aud-mxdfzs9k-j3h0",
+      "timestamp": "2026-12-07 15:45",
+      "actor": "المسؤول الإداري",
+      "action": "إنشاء حساب مستخدم/مدير",
+      "module": "الأمان والصلاحيات",
+      "details": "اختبار مدير مؤقت (branch_manager)"
+    },
+    {
+      "id": "aud-mxcb3d99-qe6h",
+      "timestamp": "2026-12-06 20:40",
+      "actor": "المسؤول الإداري",
+      "action": "تشغيل اختبار العزل الآلي",
+      "module": "الحماية وعزل المدارس",
+      "details": "نجاح جميع الفحوصات (100%)"
+    },
+    {
+      "id": "aud-mxcb3d90-tpcb",
+      "timestamp": "2026-12-06 20:40",
+      "actor": "branch_manager",
+      "action": "حظر محاولة تجاوز عزل",
+      "module": "عزل المدارس",
+      "details": "محاولة وصول من br-1 إلى br-2 في تسجيل الطلاب"
+    },
+    {
+      "id": "aud-mxcb1ou2-259z",
+      "timestamp": "2026-12-06 20:39",
+      "actor": "المسؤول الإداري",
+      "action": "تشغيل اختبار العزل الآلي",
+      "module": "الحماية وعزل المدارس",
+      "details": "رصد ملاحظات عزل"
+    },
+    {
+      "id": "aud-mxcb1djh-fgxi",
+      "timestamp": "2026-12-06 20:39",
+      "actor": "المسؤول الإداري",
+      "action": "تسجيل حصة/مهمة منفذة",
+      "module": "مستحقات الكادر",
+      "details": "أ. نورة محمد القحطاني — VERIFY-TEST-KEY-01 (test)"
+    },
+    {
+      "id": "aud-mxcb1diu-d0jk",
+      "timestamp": "2026-12-06 20:39",
+      "actor": "المسؤول الإداري",
+      "action": "تشغيل اختبار العزل الآلي",
+      "module": "الحماية وعزل المدارس",
+      "details": "رصد ملاحظات عزل"
+    },
+    {
+      "id": "aud-mxc9nwo3-nyid",
+      "timestamp": "2026-12-06 20:00",
+      "actor": "المسؤول الإداري",
+      "action": "رصد درجة",
+      "module": "الدرجات",
+      "details": "يوسف فهد العلي: 0/20"
+    },
+    {
+      "id": "aud-1",
+      "timestamp": "2026-12-06 20:00",
+      "actor": "د. طارق المنصور",
+      "action": "تهيئة النظام",
+      "module": "الحوكمة والأمان",
+      "details": "تشغيل المنظومة التعليمية متعددة المدارس وتفعيل سجل التدقيق"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "ann-1",
+      "title": "اعتماد جدول اختبارات نهاية الفصل الدراسي الأول",
+      "body": "تم اعتماد الجداول النهائية للاختبارات لجميع المراحل في فروع الرياض وجدة والدمام، وتبدأ الاختبارات صباح الأحد الموافق 20 ديسمبر.",
+      "branchId": "all",
+      "audience": "all",
+      "priority": "important",
+      "author": "الإدارة الأكاديمية المركزية",
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "ann-2",
+      "title": "لقاء أولياء الأمور الدوري لمتابعة التحصيل العلمي",
+      "body": "تدعو إدارة فرع الرياض أولياء الأمور الكرام لحضور اللقاء المفتوح مع المعلمين يوم الخميس من الساعة 4:00 عصراً حتى 7:00 مساءً.",
+      "branchId": "br-1",
+      "audience": "parents",
+      "priority": "normal",
+      "author": "د. طارق المنصور",
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "ann-3",
+      "title": "ورشة عمل تطوير المناهج التفاعلية للكادر التعليمي",
+      "body": "تعقد ورشة عمل تدريبية حول أدوات التقييم المعياري الحديثة في قاعة الاجتماعات الرئيسية لجميع معلمي الشركة.",
+      "branchId": "all",
+      "audience": "teachers",
+      "priority": "normal",
+      "author": "قسم الجودة والتدريب",
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "users": [
+    {
+      "id": "usr-1",
+      "fullName": "د. طارق المنصور",
+      "email": "t.mansour@afaq-edu.example",
+      "role": "super_admin",
+      "branchId": "all",
+      "status": "active",
+      "lastLogin": "2026-12-06",
+      "isDefault": true
+    },
+    {
+      "id": "usr-2",
+      "fullName": "أ. سارة العتيبي",
+      "email": "s.otaibi@afaq-edu.example",
+      "role": "branch_manager",
+      "branchId": "br-2",
+      "status": "active",
+      "lastLogin": "2026-12-06",
+      "isDefault": true
+    },
+    {
+      "id": "usr-3",
+      "fullName": "أ. ماجد السالم",
+      "email": "m.salem@afaq-edu.example",
+      "role": "accountant",
+      "branchId": "all",
+      "status": "active",
+      "lastLogin": "2026-12-06",
+      "isDefault": true
+    },
+    {
+      "id": "usr-4",
+      "fullName": "أ. خالد السالم",
+      "email": "k.salem@afaq-edu.example",
+      "role": "teacher",
+      "branchId": "br-1",
+      "status": "active",
+      "lastLogin": "2026-12-06",
+      "isDefault": true
+    },
+    {
+      "id": "usr-5",
+      "fullName": "فهد العلي (ولي أمر)",
+      "email": "f.alali@parent.example",
+      "role": "parent",
+      "branchId": "br-1",
+      "status": "active",
+      "lastLogin": "2026-12-06",
+      "isDefault": true
+    }
+  ],
+  "curriculumLessons": [
+    {
+      "id": "cur-1",
+      "branchId": "br-1",
+      "courseId": "crs-1",
+      "grade": "الثاني الثانوي",
+      "title": "مقدمة في التفاضل ومعدل التغير اللحظي",
+      "approvedBy": "أ. خالد السالم — قسم الرياضيات",
+      "content": "يعبّر التفاضل عن معدل التغير اللحظي للدالة بالنسبة لمتغيرها المستقل. مشتقة الدالة الثابتة تساوي صفراً دائماً لأنها لا تتغير. القاعدة الأساسية لقوة المتغير هي: مشتقة x^n تساوي n * x^(n-1). مثال: مشتقة 3x^2 + 5 هي 6x. يُستخدم التفاضل في حساب السرعة اللحظية والتسارع وتحديد القيم العظمى والصغرى للدوال الاقتصادية والهندسية.",
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "cur-2",
+      "branchId": "br-1",
+      "courseId": "crs-2",
+      "grade": "الأول الثانوي",
+      "title": "هياكل البيانات: المكدس (Stack) والطابور (Queue)",
+      "approvedBy": "أ. نورة القحطاني — قسم الحاسب",
+      "content": "المكدس (Stack) بنية بيانات خطية تعمل بمبدأ الأخير دخولاً الأول خروجاً (LIFO)، وتُستخدم في التراجع (Undo) واستدعاء الدوال. أما الطابور (Queue) فيعمل بمبدأ الأول دخولاً الأول خروجاً (FIFO) مثل طابور الطباعة وجدولة المهام. اختيار البنية المناسبة يقلل زمن البحث والمعالجة في الأنظمة الذكية.",
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "studioLessons": [
+    {
+      "id": "st-1",
+      "branchId": "br-1",
+      "courseId": "crs-1",
+      "unitTitle": "الوحدة الأولى: أساسيات التفاضل",
+      "chapterTitle": "الفصل 1: الاشتقاق وتطبيقاته",
+      "title": "الدرس الأول: قواعد الاشتقاق الهندسي",
+      "teacherName": "أ. خالد بن عبد الله السالم",
+      "accessLevel": "subscribers",
+      "durationLabel": "14:20",
+      "trimStartSec": 15,
+      "trimEndSec": 840,
+      "subtitleText": "شرح قاعدة القوة ومشتقة الثابت مع حل 4 مسائل تطبيقية.",
+      "audioSummaryScript": "أهلاً بكم طلابي الأعزاء، نلخص اليوم قاعدة الاشتقاق الأساسية: ننزل الأس ونطرح منه واحداً، ومشتقة أي ثابت تساوي صفراً.",
+      "slides": [
+        {
+          "heading": "مفهوم معدل التغير اللحظي",
+          "bullets": [
+            "الفرق بين المتوسط واللحظي",
+            "تمثيل المماس بيانياً"
+          ]
+        },
+        {
+          "heading": "قاعدة مشتقة القوة",
+          "bullets": [
+            "d/dx(x^n) = n·x^(n-1)",
+            "مشتقة الثابت = 0"
+          ]
+        }
+      ],
+      "watermarkEnabled": true,
+      "meetingUrl": "https://meet.jit.si/AfaqSmartClassMath204",
+      "recordingSaved": true,
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "classPolls": [
+    {
+      "id": "pol-1",
+      "branchId": "br-1",
+      "courseId": "crs-1",
+      "question": "هل قاعدة مشتقة حاصل ضرب دالتين واضحة قبل الانتقال للتمارين؟",
+      "options": [
+        {
+          "label": "نعم، واضحة تماماً",
+          "votes": 19
+        },
+        {
+          "label": "نحتاج مثالاً إضافياً",
+          "votes": 5
+        }
+      ],
+      "active": true,
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "adminTasks": [
+    {
+      "id": "tsk-1",
+      "branchId": "br-1",
+      "title": "اعتماد جداول الاختبارات النهائية للقسم الثانوي",
+      "assignee": "د. طارق المنصور",
+      "dueDate": "2026-12-06",
+      "priority": "high",
+      "status": "overdue"
+    },
+    {
+      "id": "tsk-2",
+      "branchId": "br-2",
+      "title": "مراجعة عقود النقل المدرسي قبل بداية الشهر الجديد",
+      "assignee": "أ. سارة العتيبي",
+      "dueDate": "2026-12-20",
+      "priority": "normal",
+      "status": "pending"
+    }
+  ],
+  "walletTransactions": [
+    {
+      "id": "wlt-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "type": "deposit",
+      "amount": 1500,
+      "description": "شحن المحفظة المدرسية عبر التحويل البنكي",
+      "date": "2026-12-06"
+    },
+    {
+      "id": "wlt-2",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "type": "store",
+      "amount": -250,
+      "description": "شراء حقيبة المنهج المتقدم والزي الرياضي",
+      "date": "2026-12-06"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-1",
+      "certificateNumber": "CERT-2026-1001",
+      "verificationCode": "VRF-AFAQ-8941",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "type": "excellence",
+      "title": "شهادة التفوق العلمي — الربع الأول",
+      "issuedBy": "د. طارق المنصور",
+      "signedDigitally": true,
+      "issuedAt": "2026-12-06"
+    },
+    {
+      "id": "cert-2",
+      "certificateNumber": "CERT-2026-1002",
+      "verificationCode": "VRF-AFAQ-9204",
+      "studentId": "std-2",
+      "branchId": "br-1",
+      "type": "transcript",
+      "title": "كشف درجات إلكتروني معتمد",
+      "issuedBy": "الإدارة الأكاديمية المركزية",
+      "signedDigitally": true,
+      "issuedAt": "2026-12-06"
+    }
+  ],
+  "parentRequests": [
+    {
+      "id": "preq-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "type": "trip_approval",
+      "title": "الموافقة على الرحلة العلمية لمركز الأبحاث",
+      "details": "أوافق على مشاركة ابني يوسف فهد العلي في الرحلة المدرسية يوم الخميس القادم.",
+      "status": "approved",
+      "createdAt": "2026-12-06"
+    },
+    {
+      "id": "preq-2",
+      "studentId": "std-3",
+      "branchId": "br-2",
+      "type": "leave",
+      "title": "تبرير غياب ليوم واحد (موعد طبي)",
+      "details": "نرفق إشعار المراجعة الطبية للطالب عمر ماجد الغامدي.",
+      "status": "pending",
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "jobApplications": [
+    {
+      "id": "job-1",
+      "branchId": "br-2",
+      "applicantName": "أ. مهند حسن الجبوري",
+      "email": "m.jubouri@edu.example",
+      "phone": "07714455992",
+      "specialty": "الفيزياء والأنظمة الذكية",
+      "yearsExperience": 6,
+      "interviewScore": 91,
+      "status": "interview",
+      "appliedAt": "2026-12-06",
+      "notes": "خبرة في المختبرات التفاعلية والتعليم الإلكتروني"
+    },
+    {
+      "id": "job-2",
+      "branchId": "br-1",
+      "applicantName": "أ. هدى عبد الله النعيمي",
+      "email": "h.nuaimi@edu.example",
+      "phone": "0559128831",
+      "specialty": "اللغة الإنجليزية والترجمة",
+      "yearsExperience": 4,
+      "interviewScore": 86,
+      "status": "new",
+      "appliedAt": "2026-12-06",
+      "notes": "حاصلة على شهادة CELTA في تدريس اللغة"
+    }
+  ],
+  "storeProducts": [
+    {
+      "id": "prd-1",
+      "branchId": "br-1",
+      "sku": "UNI-2026-M",
+      "name": "الزي المدرسي الرسمي المعتمد (مقاس متوسط)",
+      "category": "uniform",
+      "price": 180,
+      "stock": 42
+    },
+    {
+      "id": "prd-2",
+      "branchId": "br-1",
+      "sku": "BK-MATH-2",
+      "name": "حقيبة كتب الرياضيات والفيزياء المطبوعة",
+      "category": "books",
+      "price": 120,
+      "stock": 65
+    },
+    {
+      "id": "prd-3",
+      "branchId": "br-2",
+      "sku": "STN-PRO-1",
+      "name": "طقم القرطاسية والأدوات الهندسية الكامل",
+      "category": "stationery",
+      "price": 65,
+      "stock": 110
+    }
+  ],
+  "storeOrders": [
+    {
+      "id": "ord-1",
+      "orderNumber": "ORD-2026-01",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "productId": "prd-1",
+      "productName": "الزي المدرسي الرسمي المعتمد (مقاس متوسط)",
+      "quantity": 1,
+      "totalAmount": 180,
+      "status": "delivered",
+      "createdAt": "2026-12-06"
+    }
+  ],
+  "securityAlerts": [
+    {
+      "id": "sec-mxdfzscr-ipmu",
+      "timestamp": "2026-12-07 15:45",
+      "severity": "medium",
+      "category": "brute_force",
+      "summary": "محاولة دخول بكلمة مرور غير صحيحة للحساب (اختبار مدير مؤقت)",
+      "actor": "temp.mgr",
+      "resolved": false
+    },
+    {
+      "id": "sec-mxcb3d90-lkiu",
+      "timestamp": "2026-12-06 20:40",
+      "severity": "high",
+      "category": "tenant_isolation",
+      "summary": "حظر محاولة وصول غير مصرح بها عبر المدارس في قسم (تسجيل الطلاب): نطاق الجلسة br-1 حاول الوصول إلى br-2",
+      "actor": "دور: branch_manager",
+      "resolved": false
+    },
+    {
+      "id": "sec-1",
+      "timestamp": "2026-12-06 20:39",
+      "severity": "medium",
+      "category": "permission_change",
+      "summary": "تم تفعيل المصادقة الثنائية (2FA) لحساب المدير العام ومدير مدرسة بغداد",
+      "actor": "النظام الأمني الذكي",
+      "resolved": true
+    },
+    {
+      "id": "sec-2",
+      "timestamp": "2026-12-06 20:39",
+      "severity": "high",
+      "category": "student_file_access",
+      "summary": "تنبيه مراقبة: 3 محاولات دخول غير مكتملة من جهاز غير مسجل على حساب محاسب",
+      "actor": "أ. ماجد السالم",
+      "resolved": false
+    }
+  ],
+  "aiConversations": [
+    {
+      "id": "aic-1",
+      "branchId": "br-1",
+      "agentRole": "smart_principal",
+      "userRole": "branch_manager",
+      "question": "ما نسبة الحضور اليومي في المدرسة اليوم؟",
+      "answerPreview": "نسبة الحضور في أكاديمية الآفاق بالرياض اليوم مستقرة مع متابعة الحالات المتأخرة.",
+      "escalatedToHuman": false,
+      "createdAt": "2026-12-06 20:39"
+    }
+  ],
+  "lastIsolationTest": {
+    "id": "iso-mxcb3d99-ne86",
+    "executedAt": "2026-12-06 20:40",
+    "passed": true,
+    "checks": [
+      {
+        "name": "عزل بيانات المدرسة الأولى (أكاديمية الآفاق الرئيسية - الرياض) عن (فرع الآفاق للغات والتقنية - جدة)",
+        "passed": true,
+        "details": "تم التحقق من عزل 3 طالباً و2 كادراً و2 امتحاناً دون أي تسرب من المدارس الأخرى."
+      },
+      {
+        "name": "عزل عكسي للمدرسة الثانية (فرع الآفاق للغات والتقنية - جدة)",
+        "passed": true,
+        "details": "محاولات قراءة بيانات المدرسة الأولى من نطاق المدرسة الثانية محجوبة بنسبة 100%."
+      },
+      {
+        "name": "حماية الكتابة والتعديل عبر المدارس (HTTP 403 Guard)",
+        "passed": true,
+        "details": "تم التحقق من تفعيل حارس الصلاحيات الخادمي لرفض أي تعديل عبر المدارس وتسجيله أمنياً."
+      },
+      {
+        "name": "حماية منع التكرار في مستحقات الكادر",
+        "passed": true,
+        "details": "جميع ملفات الكادر مهيأة بسجل مفاتيح الحصص الفريدة لمنع احتساب الحصة مرتين."
+      },
+      {
+        "name": "حماية إغلاق أوراق الامتحان المسلمة",
+        "passed": true,
+        "details": "جميع الأوراق المسلمة مقفلة برقم إيصال رسمي ولا تفتح إلا بسبب إداري موثق."
+      }
+    ]
+  },
+  "studentAcademicHistory": [
+    {
+      "id": "ah-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "academicYear": "2025 - 2026",
+      "grade": "الأول الثانوي",
+      "section": "شعبة أ",
+      "averagePct": 91,
+      "outcome": "passed",
+      "nextGrade": "الثاني الثانوي",
+      "decisionNote": "ترفيع مستحق بتفوق علمي",
+      "approvedBy": "د. طارق المنصور",
+      "recordedAt": "2026-06-15"
+    },
+    {
+      "id": "ah-2",
+      "studentId": "std-3",
+      "branchId": "br-2",
+      "academicYear": "2025 - 2026",
+      "grade": "الثاني المتوسط",
+      "section": "شعبة ب",
+      "averagePct": 79,
+      "outcome": "passed",
+      "nextGrade": "الثالث المتوسط",
+      "decisionNote": "اجتياز كامل المقررات",
+      "approvedBy": "أ. سارة العتيبي",
+      "recordedAt": "2026-06-15"
+    }
+  ],
+  "promotionBatches": [],
+  "promotionDecisions": [],
+  "studentYearEnrollments": [
+    {
+      "id": "enr-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "academicYear": "2025 - 2026",
+      "grade": "الأول الثانوي",
+      "section": "شعبة أ",
+      "status": "completed",
+      "enrolledAt": "2025-09-01"
+    },
+    {
+      "id": "enr-2",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "academicYear": "2026 - 2027",
+      "grade": "الثاني الثانوي",
+      "section": "شعبة أ",
+      "status": "active",
+      "enrolledAt": "2026-09-01"
+    }
+  ],
+  "studentStatusHistory": [
+    {
+      "id": "ssh-1",
+      "studentId": "std-1",
+      "branchId": "br-1",
+      "status": "ترفيع إلى الثاني الثانوي",
+      "reason": "اعتماد نتائج السنة الدراسية 2025 - 2026",
+      "changedBy": "د. طارق المنصور",
+      "timestamp": "2026-06-15 10:00"
+    }
+  ],
+  "registryDocuments": [
+    {
+      "id": "doc-1",
+      "ownerType": "student",
+      "ownerId": "std-1",
+      "branchId": "br-1",
+      "title": "وثيقة التسجيل والهوية الوطنية الموحدة",
+      "docType": "id_card",
+      "fileName": "student-id-std1.txt",
+      "mimeType": "text/plain",
+      "dataUrl": "",
+      "version": 1,
+      "uploadedBy": "مسؤول التسجيل",
+      "uploadedAt": "2026-12-07"
+    },
+    {
+      "id": "doc-2",
+      "ownerType": "teacher",
+      "ownerId": "tch-1",
+      "branchId": "br-1",
+      "title": "الشهادة الأكاديمية وعقد التوظيف",
+      "docType": "contract",
+      "fileName": "teacher-contract-tch1.txt",
+      "mimeType": "text/plain",
+      "dataUrl": "",
+      "version": 1,
+      "uploadedBy": "الموارد البشرية",
+      "uploadedAt": "2026-12-07"
+    }
+  ],
+  "registryVersions": [
+    {
+      "id": "ver-1",
+      "entityType": "student",
+      "entityId": "std-1",
+      "branchId": "br-1",
+      "version": 1,
+      "snapshotBefore": {
+        "grade": "الأول الثانوي"
+      },
+      "snapshotAfter": {
+        "grade": "الثاني الثانوي"
+      },
+      "changedBy": "د. طارق المنصور",
+      "approvedBy": "د. طارق المنصور",
+      "timestamp": "2026-12-07 15:45"
+    }
+  ],
+  "changeRequests": [
+    {
+      "id": "chr-1",
+      "branchId": "br-1",
+      "entityType": "student",
+      "entityId": "std-2",
+      "entityLabel": "ليان عبد الرحمن الشمري",
+      "category": "basic_info",
+      "requestedBy": "أ. خالد السالم",
+      "requestedRole": "teacher",
+      "reason": "تحديث رقم هاتف ولي الأمر وتصحيح الشعبة إلى (شعبة أ)",
+      "oldValues": {
+        "guardianPhone": "0508877662",
+        "section": "شعبة ب"
+      },
+      "newValues": {
+        "guardianPhone": "0508877999",
+        "section": "شعبة أ"
+      },
+      "status": "pending",
+      "source": "manual",
+      "createdAt": "2026-12-07 15:45"
+    }
+  ],
+  "approvalWorkflows": [
+    {
+      "id": "wf-grade",
+      "branchId": "br-1",
+      "category": "approved_grade",
+      "categoryLabel": "تعديل درجة معتمدة",
+      "allowedRoles": [
+        "super_admin",
+        "branch_manager"
+      ],
+      "delegatedOfficerTitle": "مدير المدرسة / مسؤول الامتحانات",
+      "requireReason": true
+    },
+    {
+      "id": "wf-basic",
+      "branchId": "br-1",
+      "category": "basic_info",
+      "categoryLabel": "تعديل البيانات الأساسية والهوية",
+      "allowedRoles": [
+        "super_admin",
+        "branch_manager"
+      ],
+      "delegatedOfficerTitle": "مسؤول التسجيل المعتمد",
+      "requireReason": true
+    },
+    {
+      "id": "wf-restore",
+      "branchId": "br-1",
+      "category": "restore",
+      "categoryLabel": "استعادة سجل مؤرشف أو فك أرشفة",
+      "allowedRoles": [
+        "super_admin",
+        "branch_manager"
+      ],
+      "delegatedOfficerTitle": "مدير المدرسة والإدارة العليا",
+      "requireReason": true
+    }
+  ],
+  "approvalDecisions": [],
+  "archivedRecords": [],
+  "bulkImportJobs": [],
+  "transferRequests": []
+}

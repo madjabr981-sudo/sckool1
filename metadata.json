@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix Smart School Management32 System2",
+  "description": "منصة متكاملة لإدارة شركة تعليمية وفروع المدارس والطلاب والمعلمين والحضور والمالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

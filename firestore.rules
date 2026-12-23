@@ -1,0 +1,255 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global Safety Net (Default Deny)
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrapOwner() {
+      return isVerifiedUser() && request.auth.token.email == 'madjabr981@gmail.com';
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        isBootstrapOwner() ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidAdminMember(data, userId) {
+      return data.keys().hasAll(['uid', 'email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['uid', 'email', 'displayName', 'role', 'createdAt', 'updatedAt'])
+        && isValidId(data.uid)
+        && data.uid == userId
+        && data.email is string && data.email.size() >= 3 && data.email.size() <= 200
+        && data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 120
+        && data.role in ['super_admin', 'branch_manager']
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidCloudSchool(data, schoolId) {
+      return data.keys().hasAll(['id', 'schoolCode', 'name', 'city', 'director', 'status', 'ownerUid', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['id', 'schoolCode', 'name', 'city', 'director', 'status', 'ownerUid', 'createdAt', 'updatedAt'])
+        && isValidId(data.id)
+        && data.id == schoolId
+        && data.schoolCode is string && data.schoolCode.size() >= 1 && data.schoolCode.size() <= 40
+        && data.name is string && data.name.size() >= 1 && data.name.size() <= 200
+        && data.city is string && data.city.size() >= 1 && data.city.size() <= 100
+        && data.director is string && data.director.size() >= 1 && data.director.size() <= 120
+        && data.status in ['active', 'expansion', 'suspended']
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidStudyMaterial(data, materialId) {
+      return data.keys().hasAll([
+          'id', 'branchId', 'courseTitle', 'grade', 'materialType',
+          'title', 'approvedBy', 'content', 'isPublic', 'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'branchId', 'courseTitle', 'grade', 'materialType',
+          'title', 'approvedBy', 'content', 'isPublic', 'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.id == materialId
+        && isValidId(data.branchId)
+        && data.courseTitle is string && data.courseTitle.size() >= 1 && data.courseTitle.size() <= 200
+        && data.grade is string && data.grade.size() >= 1 && data.grade.size() <= 100
+        && data.materialType in ['lesson', 'malzama', 'explanation', 'qa']
+        && data.title is string && data.title.size() >= 1 && data.title.size() <= 240
+        && data.approvedBy is string && data.approvedBy.size() >= 1 && data.approvedBy.size() <= 120
+        && data.content is string && data.content.size() >= 1 && data.content.size() <= 25000
+        && data.isPublic is bool
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidPublicAdmission(data, admissionId) {
+      return data.keys().hasAll([
+          'id', 'receiptNumber', 'fullName', 'branchId', 'grade',
+          'guardianName', 'status', 'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'id', 'receiptNumber', 'fullName', 'branchId', 'grade',
+          'guardianName', 'status', 'ownerUid', 'createdAt', 'updatedAt'
+        ])
+        && isValidId(data.id)
+        && data.id == admissionId
+        && data.receiptNumber is string && data.receiptNumber.size() >= 3 && data.receiptNumber.size() <= 40
+        && data.fullName is string && data.fullName.size() >= 2 && data.fullName.size() <= 160
+        && isValidId(data.branchId)
+        && data.grade is string && data.grade.size() >= 1 && data.grade.size() <= 100
+        && data.guardianName is string && data.guardianName.size() >= 2 && data.guardianName.size() <= 160
+        && data.status in ['pending', 'approved', 'rejected']
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function isValidWorkspaceSection(data, sectionKey) {
+      return data.keys().hasAll(['sectionKey', 'revision', 'ownerUid', 'items', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['sectionKey', 'revision', 'ownerUid', 'items', 'createdAt', 'updatedAt'])
+        && isValidId(data.sectionKey)
+        && data.sectionKey == sectionKey
+        && data.revision is number && data.revision >= 0
+        && isValidId(data.ownerUid)
+        && data.ownerUid == request.auth.uid
+        && data.items is list && data.items.size() <= 2000
+        && (data.items.size() == 0 || data.items[0] is map)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /admins/{userId} {
+      allow get: if isValidId(userId) && isVerifiedUser() && (request.auth.uid == userId || isAdmin());
+      allow list: if isAdmin();
+      allow create: if isValidId(userId)
+        && isAdmin()
+        && isValidAdminMember(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(userId)
+        && isAdmin()
+        && isValidAdminMember(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['email', 'displayName', 'role', 'updatedAt']);
+      allow delete: if isValidId(userId) && isAdmin() && userId != request.auth.uid;
+    }
+
+    match /schools/{schoolId} {
+      allow get: if isValidId(schoolId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(schoolId)
+        && isAdmin()
+        && isValidCloudSchool(incoming(), schoolId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(schoolId)
+        && isAdmin()
+        && isValidCloudSchool(incoming(), schoolId)
+        && incoming().id == existing().id
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['schoolCode', 'name', 'city', 'director', 'status', 'updatedAt']);
+      allow delete: if isValidId(schoolId) && isAdmin();
+    }
+
+    match /studyMaterials/{materialId} {
+      allow get: if isValidId(materialId) && (isAdmin() || (resource != null && existing().isPublic == true));
+      allow list: if existing().isPublic == true || isAdmin();
+      allow create: if isValidId(materialId)
+        && isAdmin()
+        && isValidStudyMaterial(incoming(), materialId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(materialId)
+        && isAdmin()
+        && isValidStudyMaterial(incoming(), materialId)
+        && incoming().id == existing().id
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'branchId', 'courseTitle', 'grade', 'materialType',
+          'title', 'approvedBy', 'content', 'isPublic', 'updatedAt'
+        ]);
+      allow delete: if isValidId(materialId) && isAdmin();
+    }
+
+    match /publicAdmissions/{admissionId} {
+      allow get: if isValidId(admissionId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(admissionId)
+        && isAdmin()
+        && isValidPublicAdmission(incoming(), admissionId)
+        && incoming().status == 'pending'
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(admissionId)
+        && isAdmin()
+        && isValidPublicAdmission(incoming(), admissionId)
+        && incoming().id == existing().id
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['fullName', 'branchId', 'grade', 'guardianName', 'status', 'updatedAt']);
+      allow delete: if isValidId(admissionId) && isAdmin();
+    }
+
+    match /workspaceSections/{sectionKey} {
+      allow get: if isValidId(sectionKey) && isAdmin() && (resource == null || existing().ownerUid == request.auth.uid);
+      allow list: if isAdmin() && existing().ownerUid == request.auth.uid;
+      allow create: if isValidId(sectionKey)
+        && isAdmin()
+        && isValidWorkspaceSection(incoming(), sectionKey)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isValidId(sectionKey)
+        && isAdmin()
+        && existing().ownerUid == request.auth.uid
+        && isValidWorkspaceSection(incoming(), sectionKey)
+        && incoming().sectionKey == existing().sectionKey
+        && incoming().ownerUid == existing().ownerUid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly(['revision', 'items', 'updatedAt']);
+      allow delete: if isValidId(sectionKey) && isAdmin() && existing().ownerUid == request.auth.uid;
+    }
+
+    match /userWorkspaces/{userId} {
+      match /sections/{sectionKey} {
+        allow get: if isValidId(userId) && isValidId(sectionKey) && isVerifiedUser() && request.auth.uid == userId;
+        allow list: if isValidId(userId) && isVerifiedUser() && request.auth.uid == userId && existing().ownerUid == request.auth.uid;
+        allow create: if isValidId(userId)
+          && isValidId(sectionKey)
+          && isVerifiedUser()
+          && request.auth.uid == userId
+          && isValidWorkspaceSection(incoming(), sectionKey)
+          && incoming().createdAt == request.time
+          && incoming().updatedAt == request.time;
+        allow update: if isValidId(userId)
+          && isValidId(sectionKey)
+          && isVerifiedUser()
+          && request.auth.uid == userId
+          && existing().ownerUid == request.auth.uid
+          && isValidWorkspaceSection(incoming(), sectionKey)
+          && incoming().sectionKey == existing().sectionKey
+          && incoming().ownerUid == existing().ownerUid
+          && incoming().createdAt == existing().createdAt
+          && incoming().updatedAt == request.time
+          && incoming().diff(existing()).affectedKeys().hasOnly(['revision', 'items', 'updatedAt']);
+        allow delete: if isValidId(userId) && isValidId(sectionKey) && isVerifiedUser() && request.auth.uid == userId && existing().ownerUid == request.auth.uid;
+      }
+    }
+  }
+}

@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Cairo", "IBM Plex Sans Arabic", sans-serif;
+    --font-sans: "IBM Plex Sans Arabic", "Cairo", sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+    --surface-canvas: #f3f6fb;
+    --surface-card: #ffffff;
+    --surface-muted: #f8fafc;
+    --surface-border: #e2e8f0;
+    --text-primary: #0f172a;
+    --text-muted: #64748b;
+    --surface-navy: #0b1736;
+    --surface-navy-deep: #071028;
+    --accent-primary: #1d4ed8;
+    --accent-hover: #1e40af;
+    --accent-soft: #eff6ff;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--surface-canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    touch-action: manipulation;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.theme-canvas {
+  background-color: var(--surface-canvas);
+  color: var(--text-primary);
+}
+
+.theme-sidebar {
+  background-color: var(--surface-navy);
+}
+
+.theme-sidebar-deep {
+  background-color: var(--surface-navy-deep);
+}
+
+.theme-accent-bg {
+  background-color: var(--accent-primary);
+  color: #ffffff;
+}
+
+.theme-accent-bg:hover {
+  background-color: var(--accent-hover);
+}
+
+.theme-accent-text {
+  color: var(--accent-primary);
+}
+
+/* Clean, readable dark-mode surface & text adaptation without visual inversion */
+.dark body,
+.dark .theme-canvas {
+  background-color: #090d16;
+  color: #f1f5f9;
+}
+
+.dark header {
+  background-color: rgba(15, 23, 42, 0.94);
+  border-color: #1e293b;
+}
+
+.dark main section,
+.dark main article,
+.dark main .bg-white {
+  background-color: #111827;
+  border-color: #1f2937;
+  color: #f1f5f9;
+}
+
+.dark main .bg-slate-50,
+.dark main .bg-slate-50\/90,
+.dark main .bg-slate-50\/80,
+.dark main .bg-slate-50\/70,
+.dark main .bg-slate-100 {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+.dark main .text-slate-900,
+.dark main .text-slate-800 {
+  color: #f8fafc;
+}
+
+.dark main .text-slate-700,
+.dark main .text-slate-600 {
+  color: #cbd5e1;
+}
+
+.dark main .text-slate-500,
+.dark main .text-slate-400 {
+  color: #94a3b8;
+}
+
+.dark main input,
+.dark main select,
+.dark main textarea {
+  background-color: #0f172a;
+  border-color: #334155;
+  color: #f1f5f9;
+}
+
+.dark main .divide-slate-200 > :not(:first-child),
+.dark main .divide-slate-100 > :not(:first-child),
+.dark main .border-slate-200,
+.dark main .border-slate-300 {
+  border-color: #1f2937;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-nums {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+@media (max-width: 767px) {
+  button,
+  select,
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  input[type="number"],
+  input[type="url"],
+  input[type="search"] {
+    min-height: 40px;
+  }
+}

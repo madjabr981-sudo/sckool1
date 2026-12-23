@@ -1,0 +1,313 @@
+{
+  "entities": {
+    "AdminMember": {
+      "title": "AdminMember",
+      "description": "Authorized cloud platform administrators allowed to sync and manage school workspace records in Firestore.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "description": "Firebase Auth UID",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "maxLength": 200
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "role": {
+          "type": "string",
+          "enum": ["super_admin", "branch_manager"]
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["uid", "email", "displayName", "role", "createdAt", "updatedAt"]
+    },
+    "CloudSchool": {
+      "title": "CloudSchool",
+      "description": "School or branch entity mirrored to Firestore for durable cross-device cloud persistence.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "schoolCode": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 40
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "city": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "director": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "status": {
+          "type": "string",
+          "enum": ["active", "expansion", "suspended"]
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "schoolCode", "name", "city", "director", "status", "ownerUid", "createdAt", "updatedAt"]
+    },
+    "PublicStudyMaterial": {
+      "title": "PublicStudyMaterial",
+      "description": "Approved lessons, study notes (malazem), explanations, and public Q&A accessible on the customer/student portal.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "branchId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "courseTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "grade": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "materialType": {
+          "type": "string",
+          "enum": ["lesson", "malzama", "explanation", "qa"]
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "approvedBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "content": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 25000
+        },
+        "isPublic": {
+          "type": "boolean"
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "branchId",
+        "courseTitle",
+        "grade",
+        "materialType",
+        "title",
+        "approvedBy",
+        "content",
+        "isPublic",
+        "ownerUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "StudentAdmissionRecord": {
+      "title": "StudentAdmissionRecord",
+      "description": "Student admission requests submitted by public customers/parents and reviewed by verified school admins.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "receiptNumber": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 40
+        },
+        "fullName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "branchId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "grade": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "guardianName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 160
+        },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "approved", "rejected"]
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "id",
+        "receiptNumber",
+        "fullName",
+        "branchId",
+        "grade",
+        "guardianName",
+        "status",
+        "ownerUid",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "WorkspaceSectionBackup": {
+      "title": "WorkspaceSectionBackup",
+      "description": "Structured native map backup of a school platform section persisted under owner account.",
+      "type": "object",
+      "properties": {
+        "sectionKey": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "revision": {
+          "type": "number"
+        },
+        "ownerUid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "items": {
+          "type": "array"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["sectionKey", "revision", "ownerUid", "items", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/admins/{userId}": {
+      "schema": {
+        "$ref": "#/entities/AdminMember"
+      },
+      "description": "Verified Firebase Admin roster controlling cloud sync privileges."
+    },
+    "/schools/{schoolId}": {
+      "schema": {
+        "$ref": "#/entities/CloudSchool"
+      },
+      "description": "Cloud-mirrored schools and branch directory."
+    },
+    "/studyMaterials/{materialId}": {
+      "schema": {
+        "$ref": "#/entities/PublicStudyMaterial"
+      },
+      "description": "Approved public study lessons, malazem, explanations, and Q&A."
+    },
+    "/publicAdmissions/{admissionId}": {
+      "schema": {
+        "$ref": "#/entities/StudentAdmissionRecord"
+      },
+      "description": "Cloud-synced student admission applications."
+    },
+    "/workspaceSections/{sectionKey}": {
+      "schema": {
+        "$ref": "#/entities/WorkspaceSectionBackup"
+      },
+      "description": "Structured cloud persistence sections for full platform restore across deployments."
+    },
+    "/userWorkspaces/{userId}/sections/{sectionKey}": {
+      "schema": {
+        "$ref": "#/entities/WorkspaceSectionBackup"
+      },
+      "description": "Per-user isolated structured cloud persistence sections enabling any verified cloud admin account to back up and sync across devices."
+    }
+  }
+}
